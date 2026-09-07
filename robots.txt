@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /tests/
+Disallow: /node_modules/
+
+Sitemap: https://swissmotors.com.au/sitemap.xml

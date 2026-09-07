@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Home",
+    "url": "https://swissmotors.com.au/",
+    "slug": ""
+  },
+  {
+    "name": "About",
+    "url": "https://swissmotors.com.au/about/",
+    "slug": "about"
+  },
+  {
+    "name": "Services",
+    "url": "https://swissmotors.com.au/services/",
+    "slug": "services"
+  },
+  {
+    "name": "Car Service Mona Vale",
+    "url": "https://swissmotors.com.au/car-service-mona-vale/",
+    "slug": "car-service-mona-vale"
+  },
+  {
+    "name": "Logbook Servicing",
+    "url": "https://swissmotors.com.au/logbook-servicing/",
+    "slug": "logbook-servicing"
+  },
+  {
+    "name": "European Car Service",
+    "url": "https://swissmotors.com.au/european-car-service/",
+    "slug": "european-car-service"
+  },
+  {
+    "name": "Brake Repairs",
+    "url": "https://swissmotors.com.au/brake-repairs/",
+    "slug": "brake-repairs"
+  },
+  {
+    "name": "Battery and Electrical",
+    "url": "https://swissmotors.com.au/battery-and-electrical/",
+    "slug": "battery-and-electrical"
+  },
+  {
+    "name": "Air Conditioning Service",
+    "url": "https://swissmotors.com.au/air-conditioning-service/",
+    "slug": "air-conditioning-service"
+  },
+  {
+    "name": "Wheel Alignment and Suspension",
+    "url": "https://swissmotors.com.au/wheel-alignment-and-suspension/",
+    "slug": "wheel-alignment-and-suspension"
+  },
+  {
+    "name": "Timing Belt Service",
+    "url": "https://swissmotors.com.au/timing-belt-mona-vale/",
+    "slug": "timing-belt-mona-vale"
+  },
+  {
+    "name": "Rego and Pink Slip Inspections",
+    "url": "https://swissmotors.com.au/rego-pink-slip-inspections/",
+    "slug": "rego-pink-slip-inspections"
+  },
+  {
+    "name": "Contact",
+    "url": "https://swissmotors.com.au/contact/",
+    "slug": "contact"
+  },
+  {
+    "name": "Privacy Policy",
+    "url": "https://swissmotors.com.au/privacy-policy/",
+    "slug": "privacy-policy"
+  }
+]

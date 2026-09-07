@@ -1,0 +1,23 @@
+{
+  "name": "swissmotor-website",
+  "version": "1.0.0",
+  "description": "Swiss Motors static workshop website. Development tools only; no production dependencies.",
+  "private": true,
+  "scripts": {
+    "preview": "python scripts/preview.py",
+    "build": "python scripts/build.py",
+    "assets": "python scripts/optimise_assets.py",
+    "test": "node tests/site-checks.mjs",
+    "lighthouse": "node tests/lighthouse.mjs",
+    "package": "python scripts/package_site.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.63.0",
+    "lighthouse": "^13.4.1"
+  }
+}

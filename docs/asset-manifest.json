@@ -1,0 +1,275 @@
+[
+  {
+    "original": "rsw_1440h_1440-3.jpg",
+    "output": "assets\\images\\swiss-motors-mechanic-mona-vale-640.webp",
+    "width": 640,
+    "height": 288,
+    "bytes": 34180
+  },
+  {
+    "original": "rsw_1440h_1440-3.jpg",
+    "output": "assets\\images\\swiss-motors-mechanic-mona-vale-960.webp",
+    "width": 960,
+    "height": 432,
+    "bytes": 64064
+  },
+  {
+    "original": "rsw_1440h_1440-3.jpg",
+    "output": "assets\\images\\swiss-motors-mechanic-mona-vale-1440.webp",
+    "width": 1440,
+    "height": 648,
+    "bytes": 122406
+  },
+  {
+    "original": "rsw_1440h_1440-4.jpg",
+    "output": "assets\\images\\swiss-motors-workshop-mona-vale-640.webp",
+    "width": 640,
+    "height": 309,
+    "bytes": 39516
+  },
+  {
+    "original": "rsw_1440h_1440-4.jpg",
+    "output": "assets\\images\\swiss-motors-workshop-mona-vale-960.webp",
+    "width": 960,
+    "height": 464,
+    "bytes": 82186
+  },
+  {
+    "original": "rsw_1440h_1440-4.jpg",
+    "output": "assets\\images\\swiss-motors-workshop-mona-vale-1440.webp",
+    "width": 1440,
+    "height": 696,
+    "bytes": 173642
+  },
+  {
+    "original": "rsw_1440h_1440-5.jpg",
+    "output": "assets\\images\\swiss-motors-car-servicing-640.webp",
+    "width": 640,
+    "height": 288,
+    "bytes": 31674
+  },
+  {
+    "original": "rsw_1440h_1440-5.jpg",
+    "output": "assets\\images\\swiss-motors-car-servicing-960.webp",
+    "width": 960,
+    "height": 432,
+    "bytes": 59362
+  },
+  {
+    "original": "rsw_1440h_1440-5.jpg",
+    "output": "assets\\images\\swiss-motors-car-servicing-1440.webp",
+    "width": 1440,
+    "height": 648,
+    "bytes": 114276
+  },
+  {
+    "original": "auto-repair-shop-workshop-brake-disc-1954636.jpg",
+    "output": "assets\\images\\brake-disc-service-640.webp",
+    "width": 640,
+    "height": 414,
+    "bytes": 22950
+  },
+  {
+    "original": "auto-repair-shop-workshop-brake-disc-1954636.jpg",
+    "output": "assets\\images\\brake-disc-service-960.webp",
+    "width": 960,
+    "height": 620,
+    "bytes": 46478
+  },
+  {
+    "original": "auto-repair-shop-workshop-brake-disc-1954636.jpg",
+    "output": "assets\\images\\brake-disc-service-1440.webp",
+    "width": 1280,
+    "height": 827,
+    "bytes": 99292
+  },
+  {
+    "original": "car-2189877_1280.jpg",
+    "output": "assets\\images\\car-air-conditioning-controls-640.webp",
+    "width": 640,
+    "height": 425,
+    "bytes": 36598
+  },
+  {
+    "original": "car-2189877_1280.jpg",
+    "output": "assets\\images\\car-air-conditioning-controls-960.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 87060
+  },
+  {
+    "original": "car-2189877_1280.jpg",
+    "output": "assets\\images\\car-air-conditioning-controls-1440.webp",
+    "width": 1280,
+    "height": 850,
+    "bytes": 194274
+  },
+  {
+    "original": "car-engine-moto-1564300.jpg",
+    "output": "assets\\images\\car-battery-electrical-640.webp",
+    "width": 640,
+    "height": 495,
+    "bytes": 28348
+  },
+  {
+    "original": "car-engine-moto-1564300.jpg",
+    "output": "assets\\images\\car-battery-electrical-960.webp",
+    "width": 960,
+    "height": 742,
+    "bytes": 53388
+  },
+  {
+    "original": "car-engine-moto-1564300.jpg",
+    "output": "assets\\images\\car-battery-electrical-1440.webp",
+    "width": 1280,
+    "height": 989,
+    "bytes": 96266
+  },
+  {
+    "original": "car-engine-motor-wires-2773263.jpg",
+    "output": "assets\\images\\engine-timing-system-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 51372
+  },
+  {
+    "original": "car-engine-motor-wires-2773263.jpg",
+    "output": "assets\\images\\engine-timing-system-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 100508
+  },
+  {
+    "original": "car-engine-motor-wires-2773263.jpg",
+    "output": "assets\\images\\engine-timing-system-1440.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 204558
+  },
+  {
+    "original": "car-tire-trapped-towing.jpg",
+    "output": "assets\\images\\car-wheel-alignment-640.webp",
+    "width": 640,
+    "height": 425,
+    "bytes": 25232
+  },
+  {
+    "original": "car-tire-trapped-towing.jpg",
+    "output": "assets\\images\\car-wheel-alignment-960.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 45320
+  },
+  {
+    "original": "car-tire-trapped-towing.jpg",
+    "output": "assets\\images\\car-wheel-alignment-1440.webp",
+    "width": 1440,
+    "height": 957,
+    "bytes": 77840
+  },
+  {
+    "original": "car-wheel-auto-1458721.jpg",
+    "output": "assets\\images\\car-wheel-tyre-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 24410
+  },
+  {
+    "original": "car-wheel-auto-1458721.jpg",
+    "output": "assets\\images\\car-wheel-tyre-960.webp",
+    "width": 960,
+    "height": 539,
+    "bytes": 48910
+  },
+  {
+    "original": "car-wheel-auto-1458721.jpg",
+    "output": "assets\\images\\car-wheel-tyre-1440.webp",
+    "width": 1280,
+    "height": 719,
+    "bytes": 96546
+  },
+  {
+    "original": "engine-transmission-disassembled-1381998.jpg",
+    "output": "assets\\images\\transmission-components-640.webp",
+    "width": 640,
+    "height": 396,
+    "bytes": 34502
+  },
+  {
+    "original": "engine-transmission-disassembled-1381998.jpg",
+    "output": "assets\\images\\transmission-components-960.webp",
+    "width": 960,
+    "height": 593,
+    "bytes": 65662
+  },
+  {
+    "original": "engine-transmission-disassembled-1381998.jpg",
+    "output": "assets\\images\\transmission-components-1440.webp",
+    "width": 1280,
+    "height": 791,
+    "bytes": 122358
+  },
+  {
+    "original": "insurance-damage-repair-539659.jpg",
+    "output": "assets\\images\\vehicle-inspection-checklist-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 24792
+  },
+  {
+    "original": "insurance-damage-repair-539659.jpg",
+    "output": "assets\\images\\vehicle-inspection-checklist-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 44924
+  },
+  {
+    "original": "insurance-damage-repair-539659.jpg",
+    "output": "assets\\images\\vehicle-inspection-checklist-1440.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 76256
+  },
+  {
+    "original": "services-page-bg.jpg",
+    "output": "assets\\images\\automotive-workshop-tools-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 16222
+  },
+  {
+    "original": "services-page-bg.jpg",
+    "output": "assets\\images\\automotive-workshop-tools-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 25942
+  },
+  {
+    "original": "services-page-bg.jpg",
+    "output": "assets\\images\\automotive-workshop-tools-1440.webp",
+    "width": 1440,
+    "height": 960,
+    "bytes": 41960
+  },
+  {
+    "original": "winter-tires-tire-service-automobile-2861853.jpg",
+    "output": "assets\\images\\tyre-service-640.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 25010
+  },
+  {
+    "original": "winter-tires-tire-service-automobile-2861853.jpg",
+    "output": "assets\\images\\tyre-service-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 43110
+  },
+  {
+    "original": "winter-tires-tire-service-automobile-2861853.jpg",
+    "output": "assets\\images\\tyre-service-1440.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 69566
+  }
+]

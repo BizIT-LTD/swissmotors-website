@@ -1,0 +1,54 @@
+[
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\\-3(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/swiss-motors-mechanic-mona-vale-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\\-4(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/swiss-motors-workshop-mona-vale-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\\-5(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/swiss-motors-car-servicing-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/auto\\-repair\\-shop\\-workshop\\-brake\\-disc\\-1954636(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/brake-disc-service-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\\-2189877_1280(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/car-air-conditioning-controls-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\\-engine\\-moto\\-1564300(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/car-battery-electrical-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\\-engine\\-motor\\-wires\\-2773263(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/engine-timing-system-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\\-tire\\-trapped\\-towing(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/car-wheel-alignment-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\\-wheel\\-auto\\-1458721(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/car-wheel-tyre-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/engine\\-transmission\\-disassembled\\-1381998(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/transmission-components-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/insurance\\-damage\\-repair\\-539659(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/vehicle-inspection-checklist-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/services\\-page\\-bg(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/automotive-workshop-tools-1440.webp"
+  },
+  {
+    "pattern": "^wp-content/uploads/[0-9]{4}/[0-9]{2}/winter\\-tires\\-tire\\-service\\-automobile\\-2861853(?:-[0-9]+x[0-9]+)?\\.jpg$",
+    "target": "/assets/images/tyre-service-1440.webp"
+  }
+]

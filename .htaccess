@@ -1,0 +1,75 @@
+# Hostinger Apache/LiteSpeed. Upload this file with the generated static website.
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Apply production redirects only to the production domain; localhost stays HTTP.
+RewriteCond %{HTTP_HOST} ^(?:www\.)?swissmotors\.com\.au$ [NC]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.swissmotors\.com\.au$ [NC]
+RewriteRule ^ https://swissmotors.com.au%{REQUEST_URI} [R=301,L,NE]
+
+# Preserve discovery from the former WordPress sitemap URLs.
+RewriteRule ^(?:sitemap_index|page-sitemap|wp-sitemap)\.xml$ /sitemap.xml [R=301,L]
+
+# Preserve legacy WordPress image URLs for supplied photos, including resized variants.
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\-3(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/swiss-motors-mechanic-mona-vale-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\-4(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/swiss-motors-workshop-mona-vale-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/rsw_1440h_1440\-5(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/swiss-motors-car-servicing-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/auto\-repair\-shop\-workshop\-brake\-disc\-1954636(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/brake-disc-service-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\-2189877_1280(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/car-air-conditioning-controls-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\-engine\-moto\-1564300(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/car-battery-electrical-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\-engine\-motor\-wires\-2773263(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/engine-timing-system-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\-tire\-trapped\-towing(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/car-wheel-alignment-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/car\-wheel\-auto\-1458721(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/car-wheel-tyre-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/engine\-transmission\-disassembled\-1381998(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/transmission-components-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/insurance\-damage\-repair\-539659(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/vehicle-inspection-checklist-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/services\-page\-bg(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/automotive-workshop-tools-1440.webp [R=301,L]
+RewriteRule ^wp-content/uploads/[0-9]{4}/[0-9]{2}/winter\-tires\-tire\-service\-automobile\-2861853(?:-[0-9]+x[0-9]+)?\.jpg$ /assets/images/tyre-service-1440.webp [R=301,L]
+
+# All six existing page routes are preserved, including timing-belt-mona-vale.
+# Normalise explicitly requested index.html files and real page directories.
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html(?:[?\s]) [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.+)$ /$1/ [R=301,L]
+
+# Source and audit files must not be exposed if the repository is uploaded.
+RewriteRule ^(?:docs|scripts|tests|node_modules|test-results|playwright-report)(?:/|$) - [F,L]
+RewriteRule ^(?:\.git|\.env)(?:/|$) - [F,L]
+</IfModule>
+
+<FilesMatch "^(?:README\.md|requirements\.txt|package(?:-lock)?\.json|playwright\.config\..*|\.gitignore)$">
+Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "DENY"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+</IfModule>
+
+<IfModule mod_mime.c>
+AddType image/webp .webp
+AddType application/manifest+json .webmanifest
+AddType text/plain .txt
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+ExpiresByType image/webp "access plus 30 days"
+ExpiresByType image/jpeg "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType image/x-icon "access plus 30 days"
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/ld+json application/xml image/svg+xml
+</IfModule>
